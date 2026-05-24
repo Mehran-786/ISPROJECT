@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade-Sentinel | Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <canvas id="nodeCanvas"></canvas>
+    <div class="particle-field" id="particleField"></div>
+
+    <div class="dashboard-wrapper">
+        <nav class="dash-nav glass-nav">
+            <div class="nav-brand">
+                <svg viewBox="0 0 48 48" fill="none" class="nav-logo">
+                    <path d="M24 4L4 14V34L24 44L44 34V14L24 4Z" stroke="url(#ng)" stroke-width="2" fill="none"/>
+                    <circle cx="24" cy="24" r="6" stroke="url(#ng)" stroke-width="2" fill="rgba(0,255,136,0.1)"/>
+                    <defs><linearGradient id="ng" x1="0" y1="0" x2="48" y2="48"><stop offset="0%" stop-color="#00ff88"/><stop offset="100%" stop-color="#00d4ff"/></linearGradient></defs>
+                </svg>
+                <span class="nav-title">Trade-Sentinel</span>
+            </div>
+            <div class="nav-user">
+                <div class="user-avatar">{{ username[0] | upper }}</div>
+                <span class="user-name">{{ username }}</span>
+                <a href="{{ url_for('logout') }}" class="btn-logout" id="logoutBtn" title="Logout">⏻</a>
+            </div>
+        </nav>
+
+        {% if security_alert %}
+        <div class="glass-card fade-in-up" style="background: rgba(255, 77, 106, 0.12); border: 1px solid var(--danger); padding: 1.25rem 1.5rem; margin-bottom: 2rem; border-radius: var(--radius-md); display: flex; align-items: center; gap: 1.25rem; box-shadow: 0 0 25px rgba(255, 77, 106, 0.15);">
+            <span style="font-size: 1.8rem; filter: drop-shadow(0 0 8px var(--danger));">⚠️</span>
+            <div>
+                <h3 style="color: var(--danger); font-size: 1.05rem; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase;">Intrusion Detection Alert</h3>
+                <p style="color: var(--text-primary); font-size: 0.92rem; margin-top: 0.3rem; line-height: 1.45;">{{ security_alert }}</p>
+            </div>
+        </div>
+        {% endif %}
+
+        <section class="welcome-hero">
+            <div class="welcome-content">
+                <p class="welcome-label animate-label">Authenticated Trader</p>
+                <h1 class="welcome-heading">
+                    <span class="welcome-text animate-welcome">Welcome</span>
+                    <span class="username-glow animate-name">{{ username }}</span>
+                </h1>
+                <p class="welcome-sub animate-sub">Your whale tracker command center is online.</p>
+            </div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card glass-card animate-card" style="--delay:0.4s">
+                <div class="stat-icon green">📈</div>
+                <div class="stat-info"><p class="stat-value" id="statPortfolio">$0.00</p><p class="stat-label">Portfolio Value</p></div>
+            </div>
+            <div class="stat-card glass-card animate-card" style="--delay:0.55s">
+                <div class="stat-icon cyan">🐋</div>
+                <div class="stat-info"><p class="stat-value" id="statAlerts">0</p><p class="stat-label">Whale Alerts (24h)</p></div>
+            </div>
+            <div class="stat-card glass-card animate-card" style="--delay:0.7s">
+                <div class="stat-icon purple">💹</div>
+                <div class="stat-info"><p class="stat-value" id="statTrades">0</p><p class="stat-label">Active Trades</p></div>
+            </div>
+            <div class="stat-card glass-card animate-card" style="--delay:0.85s">
+                <div class="stat-icon amber">🛡️</div>
+                <div class="stat-info"><p class="stat-value">Active</p><p class="stat-label">Sentinel Status</p></div>
+            </div>
+        </section>
+
+        <section class="live-feed glass-card animate-card" style="--delay:1s">
+            <div class="feed-header"><h2><span class="pulse-dot"></span> Live Whale Feed</h2></div>
+            <div class="feed-list" id="feedList"></div>
+        </section>
+    </div>
+
+    <script src="{{ url_for('static', filename='nodes.js') }}"></script>
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+2026-05-15 16:19:55,383 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.20:5000
+2026-05-15 16:19:55,383 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-15 16:19:55,383 - INFO -  * Restarting with stat
+2026-05-15 16:19:55,704 - WARNING -  * Debugger is active!
+2026-05-15 16:19:55,710 - INFO -  * Debugger PIN: 194-280-017
+2026-05-15 16:20:28,773 - INFO - 127.0.0.1 - - [15/May/2026 16:20:28] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-15 16:20:28,801 - INFO - 127.0.0.1 - - [15/May/2026 16:20:28] "GET /login HTTP/1.1" 200 -
+2026-05-15 16:20:29,114 - INFO - 127.0.0.1 - - [15/May/2026 16:20:29] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 16:20:29,120 - INFO - 127.0.0.1 - - [15/May/2026 16:20:29] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-15 16:20:31,134 - INFO - 127.0.0.1 - - [15/May/2026 16:20:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-15 16:20:39,724 - INFO - 127.0.0.1 - - [15/May/2026 16:20:39] "GET /register HTTP/1.1" 200 -
+2026-05-15 16:20:39,776 - INFO - 127.0.0.1 - - [15/May/2026 16:20:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 16:20:39,778 - INFO - 127.0.0.1 - - [15/May/2026 16:20:39] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 16:20:44,125 - INFO - 127.0.0.1 - - [15/May/2026 16:20:44] "GET /login HTTP/1.1" 200 -
+2026-05-15 16:20:44,176 - INFO - 127.0.0.1 - - [15/May/2026 16:20:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 16:20:44,178 - INFO - 127.0.0.1 - - [15/May/2026 16:20:44] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 16:21:00,908 - INFO - 127.0.0.1 - - [15/May/2026 16:21:00] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-15 16:21:00,926 - INFO - 127.0.0.1 - - [15/May/2026 16:21:00] "GET /login HTTP/1.1" 200 -
+2026-05-15 16:21:00,974 - INFO - 127.0.0.1 - - [15/May/2026 16:21:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 16:21:00,977 - INFO - 127.0.0.1 - - [15/May/2026 16:21:00] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 16:23:00,699 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.20:5000
+2026-05-15 16:23:00,699 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-15 16:23:00,700 - INFO -  * Restarting with stat
+2026-05-15 16:23:01,028 - WARNING -  * Debugger is active!
+2026-05-15 16:23:01,031 - INFO -  * Debugger PIN: 194-280-017
+2026-05-15 16:23:02,755 - INFO - 127.0.0.1 - - [15/May/2026 16:23:02] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-15 16:23:02,784 - INFO - 127.0.0.1 - - [15/May/2026 16:23:02] "GET /login HTTP/1.1" 200 -
+2026-05-15 16:23:02,946 - INFO - 127.0.0.1 - - [15/May/2026 16:23:02] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 16:23:02,949 - INFO - 127.0.0.1 - - [15/May/2026 16:23:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 16:35:22,758 - INFO - 127.0.0.1 - - [15/May/2026 16:35:22] "GET /login HTTP/1.1" 200 -
+2026-05-15 16:35:22,852 - INFO - 127.0.0.1 - - [15/May/2026 16:35:22] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-15 16:35:22,855 - INFO - 127.0.0.1 - - [15/May/2026 16:35:22] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 16:36:05,608 - INFO - Successful login for Mehran
+2026-05-15 16:36:05,611 - INFO - 127.0.0.1 - - [15/May/2026 16:36:05] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-15 16:36:05,645 - INFO - 127.0.0.1 - - [15/May/2026 16:36:05] "GET /dashboard HTTP/1.1" 200 -
+2026-05-15 16:36:05,738 - INFO - 127.0.0.1 - - [15/May/2026 16:36:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 16:36:05,743 - INFO - 127.0.0.1 - - [15/May/2026 16:36:05] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 16:36:05,750 - INFO - 127.0.0.1 - - [15/May/2026 16:36:05] "[36mGET /static/dashboard.js HTTP/1.1[0m" 304 -
+2026-05-15 16:45:46,620 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.20:5000
+2026-05-15 16:45:46,620 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-15 16:45:46,620 - INFO -  * Restarting with stat
+2026-05-15 16:45:46,936 - WARNING -  * Debugger is active!
+2026-05-15 16:45:46,936 - INFO -  * Debugger PIN: 194-280-017
+2026-05-15 16:45:47,470 - INFO - 127.0.0.1 - - [15/May/2026 16:45:47] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-15 16:45:47,519 - INFO - 127.0.0.1 - - [15/May/2026 16:45:47] "GET /login HTTP/1.1" 200 -
+2026-05-15 16:45:47,739 - INFO - 127.0.0.1 - - [15/May/2026 16:45:47] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 16:45:47,740 - INFO - 127.0.0.1 - - [15/May/2026 16:45:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:06:08,971 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2026-05-15 17:06:08,972 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-15 17:06:08,974 - INFO -  * Restarting with stat
+2026-05-15 17:06:09,535 - WARNING -  * Debugger is active!
+2026-05-15 17:06:09,539 - INFO -  * Debugger PIN: 138-155-293
+2026-05-15 17:06:09,557 - INFO - 127.0.0.1 - - [15/May/2026 17:06:09] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-15 17:06:09,573 - INFO - 127.0.0.1 - - [15/May/2026 17:06:09] "GET /login HTTP/1.1" 200 -
+2026-05-15 17:06:09,706 - INFO - 127.0.0.1 - - [15/May/2026 17:06:09] "GET /static/nodes.js HTTP/1.1" 200 -
+2026-05-15 17:06:09,707 - INFO - 127.0.0.1 - - [15/May/2026 17:06:09] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-15 17:06:11,766 - INFO - 127.0.0.1 - - [15/May/2026 17:06:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-15 17:06:46,979 - INFO - Successful login for Mehran
+2026-05-15 17:06:46,980 - INFO - 127.0.0.1 - - [15/May/2026 17:06:46] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-15 17:06:46,995 - INFO - 127.0.0.1 - - [15/May/2026 17:06:46] "GET /dashboard HTTP/1.1" 200 -
+2026-05-15 17:06:47,043 - INFO - 127.0.0.1 - - [15/May/2026 17:06:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:06:47,049 - INFO - 127.0.0.1 - - [15/May/2026 17:06:47] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:06:47,051 - INFO - 127.0.0.1 - - [15/May/2026 17:06:47] "GET /static/dashboard.js HTTP/1.1" 200 -
+2026-05-15 17:07:04,214 - INFO - 127.0.0.1 - - [15/May/2026 17:07:04] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-15 17:07:04,223 - INFO - 127.0.0.1 - - [15/May/2026 17:07:04] "GET /login HTTP/1.1" 200 -
+2026-05-15 17:07:04,259 - INFO - 127.0.0.1 - - [15/May/2026 17:07:04] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:07:04,259 - INFO - 127.0.0.1 - - [15/May/2026 17:07:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:11:44,958 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2026-05-15 17:11:44,958 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-15 17:11:44,961 - INFO -  * Restarting with stat
+2026-05-15 17:11:45,573 - WARNING -  * Debugger is active!
+2026-05-15 17:11:45,575 - INFO -  * Debugger PIN: 138-155-293
+2026-05-15 17:11:45,591 - INFO - 127.0.0.1 - - [15/May/2026 17:11:45] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-15 17:11:45,604 - INFO - 127.0.0.1 - - [15/May/2026 17:11:45] "GET /login HTTP/1.1" 200 -
+2026-05-15 17:11:45,732 - INFO - 127.0.0.1 - - [15/May/2026 17:11:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:11:45,736 - INFO - 127.0.0.1 - - [15/May/2026 17:11:45] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:12:15,319 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2026-05-15 17:12:15,327 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-15 17:12:15,330 - INFO -  * Restarting with stat
+2026-05-15 17:12:15,959 - WARNING -  * Debugger is active!
+2026-05-15 17:12:15,960 - INFO -  * Debugger PIN: 138-155-293
+2026-05-15 17:12:15,974 - INFO - 127.0.0.1 - - [15/May/2026 17:12:15] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-15 17:12:15,986 - INFO - 127.0.0.1 - - [15/May/2026 17:12:15] "GET /login HTTP/1.1" 200 -
+2026-05-15 17:12:16,124 - INFO - 127.0.0.1 - - [15/May/2026 17:12:16] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:12:16,130 - INFO - 127.0.0.1 - - [15/May/2026 17:12:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:12:32,966 - WARNING - Failed login attempt for username: Mehran
+2026-05-15 17:12:33,011 - INFO - 127.0.0.1 - - [15/May/2026 17:12:33] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:12:33,052 - INFO - 127.0.0.1 - - [15/May/2026 17:12:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:12:33,058 - INFO - 127.0.0.1 - - [15/May/2026 17:12:33] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:12:47,793 - WARNING - Failed login attempt for username: mehran
+2026-05-15 17:12:47,819 - INFO - 127.0.0.1 - - [15/May/2026 17:12:47] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:12:47,853 - INFO - 127.0.0.1 - - [15/May/2026 17:12:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:12:47,861 - INFO - 127.0.0.1 - - [15/May/2026 17:12:47] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:13:00,365 - WARNING - Failed login attempt for username: 21313211241
+2026-05-15 17:13:00,366 - INFO - 127.0.0.1 - - [15/May/2026 17:13:00] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:13:00,402 - INFO - 127.0.0.1 - - [15/May/2026 17:13:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:13:00,409 - INFO - 127.0.0.1 - - [15/May/2026 17:13:00] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:13:23,845 - WARNING - Failed login attempt for username: Mehran
+2026-05-15 17:13:23,862 - INFO - 127.0.0.1 - - [15/May/2026 17:13:23] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:13:23,908 - INFO - 127.0.0.1 - - [15/May/2026 17:13:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:13:23,914 - INFO - 127.0.0.1 - - [15/May/2026 17:13:23] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:13:43,072 - WARNING - Failed login attempt for username: Mehran
+2026-05-15 17:13:43,100 - INFO - 127.0.0.1 - - [15/May/2026 17:13:43] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:13:43,139 - INFO - 127.0.0.1 - - [15/May/2026 17:13:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:13:43,145 - INFO - 127.0.0.1 - - [15/May/2026 17:13:43] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:13:56,250 - WARNING - Failed login attempt for username: Mehran
+2026-05-15 17:13:56,300 - INFO - 127.0.0.1 - - [15/May/2026 17:13:56] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:13:56,350 - INFO - 127.0.0.1 - - [15/May/2026 17:13:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:13:56,355 - INFO - 127.0.0.1 - - [15/May/2026 17:13:56] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:14:09,986 - WARNING - Failed login attempt for username: Mehran
+2026-05-15 17:14:10,011 - INFO - 127.0.0.1 - - [15/May/2026 17:14:10] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:14:10,049 - INFO - 127.0.0.1 - - [15/May/2026 17:14:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:14:10,055 - INFO - 127.0.0.1 - - [15/May/2026 17:14:10] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:33:24,614 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2026-05-15 17:33:24,614 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-15 17:33:24,617 - INFO -  * Restarting with stat
+2026-05-15 17:33:25,298 - WARNING -  * Debugger is active!
+2026-05-15 17:33:25,315 - INFO -  * Debugger PIN: 138-155-293
+2026-05-15 17:33:25,333 - INFO - 127.0.0.1 - - [15/May/2026 17:33:25] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-15 17:33:25,398 - INFO - 127.0.0.1 - - [15/May/2026 17:33:25] "GET /login HTTP/1.1" 200 -
+2026-05-15 17:33:25,517 - INFO - 127.0.0.1 - - [15/May/2026 17:33:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:33:25,534 - INFO - 127.0.0.1 - - [15/May/2026 17:33:25] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:33:26,351 - INFO - 127.0.0.1 - - [15/May/2026 17:33:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-15 17:33:45,563 - INFO - 127.0.0.1 - - [15/May/2026 17:33:45] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:33:47,053 - INFO - 127.0.0.1 - - [15/May/2026 17:33:47] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:33:52,472 - INFO - Successful login for Mehran
+2026-05-15 17:33:52,473 - ERROR - Failed to write to database log: no such table: activity_logs
+2026-05-15 17:33:52,475 - INFO - 127.0.0.1 - - [15/May/2026 17:33:52] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-15 17:33:52,513 - INFO - 127.0.0.1 - - [15/May/2026 17:33:52] "GET /dashboard HTTP/1.1" 200 -
+2026-05-15 17:33:52,564 - INFO - 127.0.0.1 - - [15/May/2026 17:33:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:33:52,566 - INFO - 127.0.0.1 - - [15/May/2026 17:33:52] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:33:52,567 - INFO - 127.0.0.1 - - [15/May/2026 17:33:52] "[36mGET /static/dashboard.js HTTP/1.1[0m" 304 -
+2026-05-15 17:33:57,670 - ERROR - Failed to write to database log: no such table: activity_logs
+2026-05-15 17:33:57,671 - INFO - 127.0.0.1 - - [15/May/2026 17:33:57] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-15 17:33:57,681 - INFO - 127.0.0.1 - - [15/May/2026 17:33:57] "GET /login HTTP/1.1" 200 -
+2026-05-15 17:33:57,718 - INFO - 127.0.0.1 - - [15/May/2026 17:33:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:33:57,719 - INFO - 127.0.0.1 - - [15/May/2026 17:33:57] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:34:23,191 - ERROR - Failed to write to database log: no such table: activity_logs
+2026-05-15 17:34:23,191 - WARNING - Failed login attempt for username: mehran
+2026-05-15 17:34:23,229 - INFO - 127.0.0.1 - - [15/May/2026 17:34:23] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:34:24,124 - ERROR - Failed to write to database log: no such table: activity_logs
+2026-05-15 17:34:24,125 - WARNING - Failed login attempt for username: mehran
+2026-05-15 17:34:24,160 - INFO - 127.0.0.1 - - [15/May/2026 17:34:24] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:34:29,444 - ERROR - Failed to write to database log: no such table: activity_logs
+2026-05-15 17:34:29,444 - WARNING - Failed login attempt for username: mehran
+2026-05-15 17:34:29,485 - INFO - 127.0.0.1 - - [15/May/2026 17:34:29] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:34:29,578 - INFO - 127.0.0.1 - - [15/May/2026 17:34:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:34:29,583 - INFO - 127.0.0.1 - - [15/May/2026 17:34:29] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:34:46,348 - ERROR - Failed to write to database log: no such table: activity_logs
+2026-05-15 17:34:46,349 - WARNING - Failed login attempt for username: mehran
+2026-05-15 17:34:46,384 - INFO - 127.0.0.1 - - [15/May/2026 17:34:46] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:34:57,198 - ERROR - Failed to write to database log: no such table: activity_logs
+2026-05-15 17:34:57,201 - INFO - 127.0.0.1 - - [15/May/2026 17:34:57] "POST /login HTTP/1.1" 200 -
+2026-05-15 17:34:57,276 - INFO - 127.0.0.1 - - [15/May/2026 17:34:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:34:57,277 - INFO - 127.0.0.1 - - [15/May/2026 17:34:57] "[36mGET /static/nodes.js HTTP/1.1[0m" 304 -
+2026-05-15 17:46:44,692 | WARNING | Failed login attempt for username: mehran
+2026-05-15 17:47:58,746 | INFO | Successful login for mehran
+2026-05-15 17:48:29,681 | WARNING | Failed login attempt for username: mehran
+2026-05-15 17:53:36,162 | INFO | Successful login for mehran
+2026-05-15 17:53:59,295 | WARNING | Failed login attempt for username: Mehran
+2026-05-15 17:53:59,889 | WARNING | Failed login attempt for username: Mehran
+2026-05-15 17:55:01,574 | WARNING | Failed login attempt for username: Mehran
+2026-05-15 17:59:02,417 | INFO | Successful login for mehran
+2026-05-15 17:59:23,053 | WARNING | Failed login attempt for username: mehran
+2026-05-15 18:03:35,322 | WARNING | Failed login attempt for username: mehran
+2026-05-15 18:03:57,512 | WARNING | Failed login attempt for username: mehran
+2026-05-15 18:04:20,420 | WARNING | Failed login attempt for username: mehran
+2026-05-15 18:04:41,104 | WARNING | Failed login attempt for username: mehran
+2026-05-15 18:05:04,562 | WARNING | Failed login attempt for username: Mehran
+2026-05-15 18:05:34,135 | INFO | Successful login for Mehran
+2026-05-16 23:16:29,038 | INFO | Successful login for mehran
+2026-05-16 23:16:49,682 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:17:03,991 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:17:25,317 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:17:44,954 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:18:04,727 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:27:16,390 | INFO | Successful login for mehran
+2026-05-16 23:28:07,004 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:28:26,900 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:28:48,093 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:29:10,903 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:29:27,877 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:30:36,232 | WARNING | Failed login attempt for username: Mehran
+2026-05-16 23:31:00,495 | INFO | Successful login for Mehran
+2026-05-16 23:41:22,659 | INFO | Successful login for user: mehran
+2026-05-16 23:41:51,395 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:42:12,672 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:42:37,343 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:42:56,438 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:43:21,096 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:43:21,097 | CRITICAL | Intrusion Alert: Account 'mehran' locked due to 5 consecutive failures.
+2026-05-16 23:45:18,622 | WARNING | Login Rejected: Account 'mehran' is in cooldown state.
+2026-05-16 23:47:05,377 | WARNING | Login Rejected: Account 'mehran' is in cooldown state.
+2026-05-16 23:49:17,392 | INFO | Successful login for user: mehran
+2026-05-16 23:53:07,673 | INFO | Successful login for user: mehran
+2026-05-16 23:53:41,169 | INFO | New user database record generated for: aayan
+2026-05-16 23:55:56,623 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:56:21,308 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:56:43,286 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:57:02,603 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:57:21,409 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:57:38,401 | WARNING | Failed login attempt for username: mehran
+2026-05-16 23:57:38,402 | CRITICAL | Intrusion Alert: Account 'mehran' locked due to exceeding 5 consecutive failures.
+2026-05-17 00:03:40,565 | INFO | Successful login for user: mehran
+2026-05-24 16:16:51,709 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,724 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,732 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,732 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,750 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,762 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,775 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,786 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,796 | WARNING | Bot attempt blocked for user: 'Mehran' (Missing CAPTCHA).
+2026-05-24 16:16:51,808 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,814 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,837 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,842 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,853 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,859 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,861 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,861 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,885 | WARNING | Bot attempt blocked for user: 'Satoshi' (Missing CAPTCHA).
+2026-05-24 16:16:51,885 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,898 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,907 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,911 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,911 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,931 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,942 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,946 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,956 | WARNING | Bot attempt blocked for user: 'Vitalik' (Missing CAPTCHA).
+2026-05-24 16:16:51,969 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:51,976 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:51,990 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:52,004 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:52,012 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:52,013 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:52,013 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:52,037 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:52,050 | WARNING | Bot attempt blocked for user: 'CZ_Whale' (Missing CAPTCHA).
+2026-05-24 16:16:52,050 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,068 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,074 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,084 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,096 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,107 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,119 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,128 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,138 | WARNING | Bot attempt blocked for user: 'Elon' (Missing CAPTCHA).
+2026-05-24 16:16:52,147 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,154 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,162 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,174 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,185 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,192 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,201 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,201 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,217 | WARNING | Bot attempt blocked for user: 'TestTrader' (Missing CAPTCHA).
+2026-05-24 16:16:52,217 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).
+2026-05-24 16:16:52,235 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).
+2026-05-24 16:16:52,241 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).
+2026-05-24 16:16:52,250 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).
+2026-05-24 16:16:52,258 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).
+2026-05-24 16:16:52,268 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).
+2026-05-24 16:16:52,276 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).
+2026-05-24 16:16:52,284 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).
+2026-05-24 16:16:52,292 | WARNING | Bot attempt blocked for user: 'mehran' (Missing CAPTCHA).

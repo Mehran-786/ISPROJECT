@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Algorithmic Trade-Sentinel — Register your trader identity.">
+    <title>Trade-Sentinel | Register</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+
+    <canvas id="nodeCanvas"></canvas>
+
+    <div class="particle-field" id="particleField"></div>
+
+    <div class="auth-wrapper">
+        <div class="glass-container fade-in-up">
+
+            <div class="brand">
+                <div class="brand-icon">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24 4L4 14V34L24 44L44 34V14L24 4Z" stroke="url(#grad1)" stroke-width="2" fill="none"/>
+                        <path d="M24 4V44" stroke="url(#grad1)" stroke-width="1.5" opacity="0.5"/>
+                        <path d="M4 14L44 34" stroke="url(#grad1)" stroke-width="1.5" opacity="0.5"/>
+                        <path d="M44 14L4 34" stroke="url(#grad1)" stroke-width="1.5" opacity="0.5"/>
+                        <circle cx="24" cy="24" r="6" stroke="url(#grad1)" stroke-width="2" fill="rgba(0,255,136,0.1)"/>
+                        <defs>
+                            <linearGradient id="grad1" x1="0" y1="0" x2="48" y2="48">
+                                <stop offset="0%" stop-color="#00ff88"/>
+                                <stop offset="100%" stop-color="#00d4ff"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <h1 class="brand-title">Trade-Sentinel</h1>
+                <p class="brand-subtitle">Create Your Identity</p>
+            </div>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+            <div class="flash-messages">
+                {% for category, message in messages %}
+                <div class="flash flash-{{ category }}">
+                    <span class="flash-icon">⚠</span>
+                    {{ message }}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            {% endwith %}
+
+            <form method="POST" action="{{ url_for('register') }}" class="auth-form" autocomplete="off" id="registerForm">
+                <div class="input-group">
+                    <label for="username">Choose Username</label>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                        <input type="text" id="username" name="username" placeholder="Pick a unique callsign" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Set Passphrase</label>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                        <input type="password" id="password" name="password" placeholder="Create a strong passphrase" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="security_key">Security Key (2FA)</label>
+                    <p class="input-hint">Choose a specific security key (e.g., glasses, bike, your pet's name) for Two-Factor Authentication.</p>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/>
+                        </svg>
+                        <input type="text" id="security_key" name="security_key" placeholder="e.g., glasses, bike, cat" required>
+                    </div>
+                </div>
+
+                <div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI" data-callback="onCaptchaSuccess" data-expired-callback="onCaptchaExpired" style="margin-bottom: 1rem; margin-top: 0.5rem; display: flex; justify-content: center;"></div>
+
+                <button type="submit" class="btn-primary" id="registerBtn" disabled style="opacity: 0.5; cursor: not-allowed;">
+                    <span class="btn-text">Initialize Identity</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Already registered? <a href="{{ url_for('login') }}" class="link-glow">Access Terminal</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='nodes.js') }}"></script>
+    <script>
+        // CAPTCHA solve hone par button ko enable karne ki logic
+        function onCaptchaSuccess() {
+            var btn = document.getElementById('registerBtn');
+            btn.disabled = false;
+            btn.style.opacity = '1';
+            btn.style.cursor = 'pointer';
+        }
+        
+        // Agar CAPTCHA expire ho jaye tou wapas disable kar dena
+        function onCaptchaExpired() {
+            var btn = document.getElementById('registerBtn');
+            btn.disabled = true;
+            btn.style.opacity = '0.5';
+            btn.style.cursor = 'not-allowed';
+        }
+    </script>
+</body>
+</html>

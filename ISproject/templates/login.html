@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Algorithmic Trade-Sentinel — Secure login to your whale tracking dashboard.">
+    <title>Trade-Sentinel | Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+
+    <canvas id="nodeCanvas"></canvas>
+    <div class="particle-field" id="particleField"></div>
+
+    <div class="auth-wrapper">
+        <div class="glass-container fade-in-up">
+
+            <div class="brand">
+                <div class="brand-icon">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24 4L4 14V34L24 44L44 34V14L24 4Z" stroke="url(#grad1)" stroke-width="2" fill="none"/>
+                        <path d="M24 4V44" stroke="url(#grad1)" stroke-width="1.5" opacity="0.5"/>
+                        <path d="M4 14L44 34" stroke="url(#grad1)" stroke-width="1.5" opacity="0.5"/>
+                        <path d="M44 14L4 34" stroke="url(#grad1)" stroke-width="1.5" opacity="0.5"/>
+                        <circle cx="24" cy="24" r="6" stroke="url(#grad1)" stroke-width="2" fill="rgba(0,255,136,0.1)"/>
+                        <defs>
+                            <linearGradient id="grad1" x1="0" y1="0" x2="48" y2="48">
+                                <stop offset="0%" stop-color="#00ff88"/>
+                                <stop offset="100%" stop-color="#00d4ff"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <h1 class="brand-title">Trade-Sentinel</h1>
+                <p class="brand-subtitle">Whale Tracker Portal</p>
+            </div>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+            <div class="flash-messages">
+                {% for category, message in messages %}
+                <div class="flash flash-{{ category }}">
+                    <span class="flash-icon">⚠</span>
+                    {{ message }}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            {% endwith %}
+
+            <form method="POST" action="{{ url_for('login') }}" class="auth-form" autocomplete="off" id="loginForm">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                        <input type="text" id="username" name="username" placeholder="Enter your callsign" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                        <input type="password" id="password" name="password" placeholder="Enter passphrase" required>
+                    </div>
+                </div>
+
+                <input type="hidden" id="security_key_hidden" name="security_key">
+
+                <div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI" data-callback="onCaptchaSuccess" data-expired-callback="onCaptchaExpired" style="margin-bottom: 1rem; margin-top: 0.5rem; display: flex; justify-content: center;"></div>
+
+                <button type="button" class="btn-primary" id="loginBtn" disabled style="opacity: 0.5; cursor: not-allowed;" onclick="show2FAModal()">
+                    <span class="btn-text">Access Terminal</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                <p>No account yet? <a href="{{ url_for('register') }}" class="link-glow">Create Identity</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="tfaModal">
+        <div class="modal-box glass-container">
+            <button class="modal-close" onclick="close2FAModal()">✖</button>
+            <div class="brand-icon" style="width: 40px; height: 40px; margin-bottom: 10px;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="2">
+                    <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/>
+                </svg>
+            </div>
+            <h2 class="modal-title" style="font-size: 1.3rem; margin-bottom: 5px;">Security Clearance</h2>
+            <p class="modal-desc" style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1.5rem;">Enter your 2FA security key to proceed.</p>
+            
+            <div class="input-group" style="text-align: left; margin-bottom: 1.5rem;">
+                <div class="input-wrapper">
+                    <input type="password" id="modal_security_key" placeholder="Enter your key" style="text-align: center; padding-left: 1rem;">
+                </div>
+            </div>
+
+            <button type="button" class="btn-primary" onclick="submitFinalLogin()">
+                <span class="btn-text">Verify & Login</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='nodes.js') }}"></script>
+    <script>
+        function onCaptchaSuccess() {
+            var btn = document.getElementById('loginBtn');
+            btn.disabled = false;
+            btn.style.opacity = '1';
+            btn.style.cursor = 'pointer';
+        }
+        
+        function onCaptchaExpired() {
+            var btn = document.getElementById('loginBtn');
+            btn.disabled = true;
+            btn.style.opacity = '0.5';
+            btn.style.cursor = 'not-allowed';
+        }
+
+        // Simple purana logic wapas le aaye
+        function show2FAModal() {
+            var user = document.getElementById('username').value.trim();
+            var pass = document.getElementById('password').value.trim();
+            
+            if(!user || !pass) {
+                alert("Please enter both username and password.");
+                return;
+            }
+            
+            document.getElementById('tfaModal').classList.add('active');
+            setTimeout(() => document.getElementById('modal_security_key').focus(), 100);
+        }
+
+        function close2FAModal() {
+            document.getElementById('tfaModal').classList.remove('active');
+        }
+
+        function submitFinalLogin() {
+            var key = document.getElementById('modal_security_key').value.trim();
+            if(!key) {
+                alert("Security Key is required to access the terminal.");
+                return;
+            }
+            document.getElementById('security_key_hidden').value = key;
+            document.getElementById('loginForm').submit();
+        }
+
+        document.getElementById('modal_security_key').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                submitFinalLogin();
+            }
+        });
+    </script>
+</body>
+</html>
